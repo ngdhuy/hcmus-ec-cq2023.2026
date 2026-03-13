@@ -1,0 +1,26 @@
+div {
+    border: 1px solid #cc3366;
+    margin: 5px;
+}
+
+div > p {
+    color: #ffffff;
+}
+
+div p {
+    background-color: #3366cc;
+}
+
+div > p, div p {
+    margin: 5px;
+    padding: 5px;
+}
+
+.red-text {
+    color: #cc3366;
+}
+
+h3.red-text {
+    font-size: 35pt;
+    background-color: #33cc66;
+}
