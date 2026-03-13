@@ -1,3 +1,21 @@
 h1 {
     color: #cc3366;
 }
+
+.red-text {
+    color: #ff1111;
+}
+
+.big-text {
+    font-size: larger;
+    font-style: italic;
+}
+
+#last-item {
+    color: #4466ff;
+    text-align: justify;
+}
+
+ol li {
+    background-color: #33cc66;
+}
