@@ -1,0 +1,9 @@
+body {
+    background: url("../img/bg.jpg");
+}
+
+h1 { color: #cc3366; }
+
+img {
+    width: 400px;
+}
